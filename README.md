@@ -1,1 +1,4 @@
 2025
+
+openrouter key
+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
